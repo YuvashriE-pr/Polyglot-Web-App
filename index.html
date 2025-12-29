@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polyglot | Explore Programming Languages</title>
+    <meta name="description"
+        content="A visual guide to popular programming languages. Explore syntax, history, and features in a modern developer-friendly interface.">
+    <meta name="keywords" content="programming, coding, python, javascript, rust, go, developer, documentation">
+    <meta name="author" content="Polyglot">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="main-header">
+            <div class="logo">
+                <span class="logo-bracket">&lt;</span>Polyglot<span class="logo-flash">_</span><span
+                    class="logo-bracket">/&gt;</span>
+            </div>
+            <nav class="main-nav">
+                <a href="#about" class="nav-link">About</a>
+                <a href="https://github.com" target="_blank" class="nav-link">GitHub</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero-section">
+                <h1 class="hero-title">Speak the language of <span class="highlight-text">Machines</span></h1>
+                <p class="hero-subtitle">An interactive journey through the syntax and soul of code.</p>
+            </section>
+
+            <section class="filter-section">
+                <!-- Filters can go here later -->
+            </section>
+
+            <section id="languages-grid" class="languages-grid">
+                <!-- Language cards will be injected here JS -->
+            </section>
+        </main>
+
+        <footer class="main-footer">
+            <p>&copy; 2024 Polyglot. Built with &hearts; and vanilla code.</p>
+        </footer>
+    </div>
+
+    <!-- Modals -->
+    <div id="modal-overlay" class="modal-overlay hidden">
+        <div class="modal-content">
+            <button id="close-modal" class="close-btn">&times;</button>
+            <div id="modal-body">
+                <!-- Dynamic Content -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts (Loaded sequentially for no-server support) -->
+    <script src="js/languages.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
